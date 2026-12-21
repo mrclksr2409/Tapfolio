@@ -47,6 +47,7 @@ class Tapfolio_Shortcode {
 			'color_adresse'      => '',
 			'show_mobil'         => 'false',
 			'show_fax'           => 'false',
+			'show_vcard'         => 'true',
 			'class'              => '',
 		);
 	}
@@ -131,6 +132,8 @@ class Tapfolio_Shortcode {
 			'email_href' => $email_href,
 			'phone_href' => Tapfolio_Fields::phone_href( $contact['telefon'] ),
 			'mobil_href' => Tapfolio_Fields::phone_href( $contact['mobil'] ),
+			'vcard_url'  => wp_validate_boolean( $atts['show_vcard'] ) ? Tapfolio_VCard::url( $person_id, $department ? $department->term_id : 0 ) : '',
+			'vcard_text' => Tapfolio_VCard::label(),
 			'show'       => array(
 				'name'      => wp_validate_boolean( $atts['show_vorname_name'] ),
 				'position'  => wp_validate_boolean( $atts['show_position'] ),

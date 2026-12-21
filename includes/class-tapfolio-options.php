@@ -44,6 +44,10 @@ class Tapfolio_Options {
 			'public_pages'   => true,
 			'has_archive'    => true,
 			'indexable'      => true,
+			'vcard_enabled'  => true,
+			'vcard_photo'    => true,
+			'vcard_country'  => '',
+			'vcard_label'    => '',
 			'update_channel' => 'stable',
 		);
 	}
@@ -57,6 +61,7 @@ class Tapfolio_Options {
 		return array(
 			'general' => array( 'slug', 'public_pages', 'has_archive' ),
 			'seo'     => array( 'indexable' ),
+			'vcard'   => array( 'vcard_enabled', 'vcard_photo', 'vcard_country', 'vcard_label' ),
 			'misc'    => array( 'update_channel' ),
 		);
 	}
@@ -162,6 +167,11 @@ class Tapfolio_Options {
 						);
 					}
 					$clean['slug'] = $slug;
+					break;
+
+				case 'vcard_country':
+				case 'vcard_label':
+					$clean[ $field ] = isset( $input[ $field ] ) ? sanitize_text_field( wp_unslash( $input[ $field ] ) ) : '';
 					break;
 
 				case 'update_channel':

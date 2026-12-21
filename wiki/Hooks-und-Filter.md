@@ -8,6 +8,8 @@
 | `tapfolio_contact` | Filter | `array $contact, int $post_id` | Kontaktdaten eines Ansprechpartners |
 | `tapfolio_template_data` | Filter | `array $view, array $atts` | Daten für das Template |
 | `tapfolio_template` | Filter | `string $template, array $view` | Pfad der Template-Datei |
+| `tapfolio_vcard_enabled` | Filter | `bool $enabled` | Ob vCard-Downloads angeboten werden |
+| `tapfolio_vcard_lines` | Filter | `array $lines, array $contact, ?WP_Term $department` | Zeilen der vCard (vor dem Umbruch) |
 
 Außerdem greift der Standard-Filter `shortcode_atts_tapfolio` für die Shortcode-Attribute.
 

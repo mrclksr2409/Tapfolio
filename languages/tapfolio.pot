@@ -6,9 +6,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: Tapfolio 1.0.0\n"
+"Project-Id-Version: Tapfolio 1.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/mrclksr2409/Tapfolio/issues\n"
-"POT-Creation-Date: 2026-12-21 15:10+0000\n"
+"POT-Creation-Date: 2026-12-21 15:33+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,17 +17,17 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: includes/admin/class-tapfolio-admin.php:64
+#: includes/admin/class-tapfolio-admin.php:65
 msgid "Tapfolio Settings"
 msgstr ""
 
-#: includes/admin/class-tapfolio-admin.php:65
-#: includes/admin/class-tapfolio-admin.php:97
+#: includes/admin/class-tapfolio-admin.php:66
+#: includes/admin/class-tapfolio-admin.php:98
 msgid "Settings"
 msgstr ""
 
 #. translators: %s: comma-separated ACF field group titles.
-#: includes/admin/class-tapfolio-admin.php:135
+#: includes/admin/class-tapfolio-admin.php:136
 #, php-format
 msgid ""
 "Tapfolio now manages the contact details itself. Please deactivate the ACF "
@@ -35,59 +35,69 @@ msgid ""
 "Tapfolio."
 msgstr ""
 
-#: includes/admin/class-tapfolio-admin.php:151
+#: includes/admin/class-tapfolio-admin.php:152
+#: includes/admin/views/settings-vcard.php:30
 #: includes/class-tapfolio-post-type.php:57
 msgid "Portrait"
 msgstr ""
 
-#: includes/admin/class-tapfolio-admin.php:155
+#: includes/admin/class-tapfolio-admin.php:156
 #: includes/class-tapfolio-fields.php:92
 msgid "Email"
 msgstr ""
 
-#: includes/admin/class-tapfolio-admin.php:156
+#: includes/admin/class-tapfolio-admin.php:157
 #: includes/class-tapfolio-fields.php:77 includes/class-tapfolio-fields.php:112
 msgid "Phone"
 msgstr ""
 
-#: includes/admin/class-tapfolio-admin.php:157
-#: includes/admin/class-tapfolio-admin.php:199
-#: includes/admin/views/settings-help.php:30
+#: includes/admin/class-tapfolio-admin.php:158
+#: includes/admin/class-tapfolio-admin.php:219
+#: includes/admin/views/settings-help.php:31
 #: includes/class-tapfolio-departments.php:282
 msgid "Shortcode"
 msgstr ""
 
-#: includes/admin/class-tapfolio-admin.php:184
+#: includes/admin/class-tapfolio-admin.php:185
 msgid "Click to copy"
 msgstr ""
 
-#: includes/admin/class-tapfolio-admin.php:196
+#: includes/admin/class-tapfolio-admin.php:203
+#: includes/class-tapfolio-fields.php:231
+msgid "Download vCard"
+msgstr ""
+
+#: includes/admin/class-tapfolio-admin.php:215
 msgid "URL"
 msgstr ""
 
-#: includes/admin/class-tapfolio-admin.php:197
+#: includes/admin/class-tapfolio-admin.php:216
 msgid "Search Engines"
 msgstr ""
 
-#: includes/admin/class-tapfolio-admin.php:198
+#: includes/admin/class-tapfolio-admin.php:217
+msgid "vCard"
+msgstr ""
+
+#: includes/admin/class-tapfolio-admin.php:218
 #: includes/admin/views/settings-misc.php:14
 msgid "Updates"
 msgstr ""
 
-#: includes/admin/class-tapfolio-admin.php:225
+#: includes/admin/class-tapfolio-admin.php:245
 #: includes/class-tapfolio-wpbakery.php:52
 msgid "Tapfolio"
 msgstr ""
 
-#: includes/admin/class-tapfolio-admin.php:226
+#: includes/admin/class-tapfolio-admin.php:246
 msgid "Contact persons, departments and their pages"
 msgstr ""
 
-#: includes/admin/class-tapfolio-admin.php:231
+#: includes/admin/class-tapfolio-admin.php:251
 msgid "Contact persons"
 msgstr ""
 
-#: includes/admin/class-tapfolio-admin.php:235
+#: includes/admin/class-tapfolio-admin.php:255
 #: includes/class-tapfolio-post-type.php:104
 msgid "Departments"
 msgstr ""
@@ -185,16 +195,22 @@ msgid "true / false – fax number (default: false)."
 msgstr ""
 
 #: includes/admin/views/settings-help.php:25
+msgid ""
+"true / false – \"Save contact\" link with the vCard download (default: true, "
+"only when enabled in the vCard tab)."
+msgstr ""
+
+#: includes/admin/views/settings-help.php:26
 msgid "Extra CSS classes of the wrapper."
 msgstr ""
 
-#: includes/admin/views/settings-help.php:31
+#: includes/admin/views/settings-help.php:32
 msgid ""
 "Also available as the element \"Contact Person\" in WPBakery (category "
 "Tapfolio)."
 msgstr ""
 
-#: includes/admin/views/settings-help.php:43
+#: includes/admin/views/settings-help.php:44
 msgid ""
 "The theme can override the markup by copying templates/ansprechpartner.php "
 "to yourtheme/tapfolio/ansprechpartner.php."
@@ -264,6 +280,61 @@ msgid ""
 "and X-Robots-Tag header) and are removed from the XML sitemap. Works with "
 "the WordPress sitemap, Yoast SEO and Rank Math. Pages that are already "
 "indexed disappear from Google after the next crawl."
+msgstr ""
+
+#: includes/admin/views/settings-vcard.php:16
+msgid "vCard download"
+msgstr ""
+
+#: includes/admin/views/settings-vcard.php:17
+msgid ""
+"Visitors save a contact person to the address book of their iPhone, Android "
+"phone or computer with one tap."
+msgstr ""
+
+#: includes/admin/views/settings-vcard.php:23
+msgid "Download"
+msgstr ""
+
+#: includes/admin/views/settings-vcard.php:25
+msgid "Offer a vCard (.vcf) for every published contact person"
+msgstr ""
+
+#: includes/admin/views/settings-vcard.php:26
+msgid ""
+"Adds a \"Save contact\" link to the contact person card. The vCard contains "
+"name, company, department, position, address, phone, mobile, fax, email, "
+"website and portrait. Works even when public pages are switched off; vCard "
+"links are never indexed."
+msgstr ""
+
+#: includes/admin/views/settings-vcard.php:32
+msgid "Embed the portrait as contact photo"
+msgstr ""
+
+#: includes/admin/views/settings-vcard.php:33
+msgid "Cropped to a 400 × 400 px JPEG (about 30–60 KB per vCard)."
+msgstr ""
+
+#: includes/admin/views/settings-vcard.php:37
+msgid "Country"
+msgstr ""
+
+#: includes/admin/views/settings-vcard.php:39
+msgid "e.g. Germany"
+msgstr ""
+
+#: includes/admin/views/settings-vcard.php:40
+msgid "Added to the address in the vCard. Leave empty to omit."
+msgstr ""
+
+#: includes/admin/views/settings-vcard.php:44
+msgid "Link text"
+msgstr ""
+
+#: includes/admin/views/settings-vcard.php:46
+#: includes/class-tapfolio-vcard.php:57
+msgid "Save contact"
 msgstr ""
 
 #: includes/class-tapfolio-departments.php:168
@@ -385,16 +456,16 @@ msgstr ""
 msgid "Shortcode:"
 msgstr ""
 
-#: includes/class-tapfolio-fields.php:296
+#: includes/class-tapfolio-fields.php:301
 msgid "Name (filled in automatically if left empty)"
 msgstr ""
 
-#: includes/class-tapfolio-options.php:153
+#: includes/class-tapfolio-options.php:158
 msgid "The URL slug must not be empty. The previous value was kept."
 msgstr ""
 
 #. translators: %s: URL slug.
-#: includes/class-tapfolio-options.php:160
+#: includes/class-tapfolio-options.php:165
 #, php-format
 msgid ""
 "A page with the path \"%s\" already exists. The contact person archive may "
@@ -640,20 +711,24 @@ msgstr ""
 msgid "Show fax number"
 msgstr ""
 
-#: includes/class-tapfolio-wpbakery.php:83
+#: includes/class-tapfolio-wpbakery.php:81
+msgid "Show vCard download"
+msgstr ""
+
+#: includes/class-tapfolio-wpbakery.php:84
 msgid "Extra CSS class"
 msgstr ""
 
-#: includes/class-tapfolio-wpbakery.php:85
-#: includes/class-tapfolio-wpbakery.php:106
-#: includes/class-tapfolio-wpbakery.php:122
+#: includes/class-tapfolio-wpbakery.php:86
+#: includes/class-tapfolio-wpbakery.php:107
+#: includes/class-tapfolio-wpbakery.php:123
 msgid "Design"
 msgstr ""
 
-#: includes/class-tapfolio-wpbakery.php:132
+#: includes/class-tapfolio-wpbakery.php:133
 msgid "— Select —"
 msgstr ""
 
-#: includes/class-tapfolio-wpbakery.php:159
+#: includes/class-tapfolio-wpbakery.php:160
 msgid "— None —"
 msgstr ""

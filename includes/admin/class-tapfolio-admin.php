@@ -30,6 +30,7 @@ class Tapfolio_Admin {
 		$post_type = Tapfolio_Post_Type::POST_TYPE;
 		add_filter( 'manage_' . $post_type . '_posts_columns', array( $this, 'columns' ) );
 		add_action( 'manage_' . $post_type . '_posts_custom_column', array( $this, 'column_content' ), 10, 2 );
+		add_filter( 'post_row_actions', array( $this, 'row_actions' ), 10, 2 );
 
 		wpb_admin_ui_register( array( 'pages' => array( self::SLUG ) ) );
 	}
@@ -187,6 +188,24 @@ class Tapfolio_Admin {
 	}
 
 	/**
+	 * "Download vCard" row action.
+	 *
+	 * @param array   $actions Row actions.
+	 * @param WP_Post $post    Post.
+	 * @return array
+	 */
+	public function row_actions( $actions, $post ) {
+		if ( Tapfolio_Post_Type::POST_TYPE !== $post->post_type || 'publish' !== $post->post_status ) {
+			return $actions;
+		}
+		$url = Tapfolio_VCard::url( $post->ID );
+		if ( '' !== $url ) {
+			$actions['tapfolio_vcard'] = '<a href="' . esc_url( $url ) . '" download>' . esc_html__( 'Download vCard', 'tapfolio' ) . '</a>';
+		}
+		return $actions;
+	}
+
+	/**
 	 * Settings tabs.
 	 *
 	 * @return array<string,string>
@@ -195,6 +214,7 @@ class Tapfolio_Admin {
 		return array(
 			'general' => __( 'URL', 'tapfolio' ),
 			'seo'     => __( 'Search Engines', 'tapfolio' ),
+			'vcard'   => __( 'vCard', 'tapfolio' ),
 			'misc'    => __( 'Updates', 'tapfolio' ),
 			'help'    => __( 'Shortcode', 'tapfolio' ),
 		);

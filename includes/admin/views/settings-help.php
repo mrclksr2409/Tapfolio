@@ -22,6 +22,7 @@ $tapfolio_attributes = array(
 	'color_adresse'      => __( 'Hex color of the address.', 'tapfolio' ),
 	'show_mobil'         => __( 'true / false – mobile number (default: false).', 'tapfolio' ),
 	'show_fax'           => __( 'true / false – fax number (default: false).', 'tapfolio' ),
+	'show_vcard'         => __( 'true / false – "Save contact" link with the vCard download (default: true, only when enabled in the vCard tab).', 'tapfolio' ),
 	'class'              => __( 'Extra CSS classes of the wrapper.', 'tapfolio' ),
 );
 

@@ -16,6 +16,7 @@ Im Template steht das Array `$tapfolio` zur Verfügung:
 | `department` | `WP_Term` der Abteilung oder `null` |
 | `action` | `mode` (`contact`/`button`), `text`, `class`, `url` |
 | `email_href`, `phone_href`, `mobil_href` | fertige `mailto:`/`tel:`-Links |
+| `vcard_url`, `vcard_text` | Download-Link der vCard (leer, wenn deaktiviert) und Linktext |
 | `show` | `name`, `position`, `firma`, `separator`, `adresse`, `mobil`, `fax` (bool) |
 | `colors` | `name`, `separator`, `adresse` (Hex oder leer) |
 | `class` | zusätzliche CSS-Klassen |

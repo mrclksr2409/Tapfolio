@@ -14,6 +14,8 @@
  *     @type string       $email_href mailto: link incl. subject.
  *     @type string       $phone_href tel: link of the phone number.
  *     @type string       $mobil_href tel: link of the mobile number.
+ *     @type string       $vcard_url  vCard download URL (empty when disabled).
+ *     @type string       $vcard_text Link text of the vCard download.
  *     @type array        $show       name, position, firma, separator, adresse, mobil, fax (bool).
  *     @type array        $colors     name, separator, adresse (hex or empty).
  *     @type string       $class      Extra CSS classes of the wrapper.
@@ -60,7 +62,7 @@ $tapfolio_image = static function () use ( $tapfolio_contact ) {
 	<?php
 };
 
-$tapfolio_icon_link = static function ( $icon, $label, $href ) {
+$tapfolio_icon_link = static function ( $icon, $label, $href, $download = false ) {
 	?>
 	<div class="q_icon_with_title tiny normal_icon left_from_title vc_hidden-xs">
 		<div class="icon_text_holder">
@@ -72,7 +74,7 @@ $tapfolio_icon_link = static function ( $icon, $label, $href ) {
 						</span>
 					</div>
 					<?php if ( '' !== $href ) : ?>
-						<a itemprop="url" href="<?php echo esc_url( $href, array( 'mailto', 'tel' ) ); ?>" target="_self" class="icon_title" style="color: #ffffff; font-weight: 400;"><?php echo esc_html( $label ); ?></a>
+						<a itemprop="url" href="<?php echo esc_url( $href, array( 'mailto', 'tel', 'http', 'https' ) ); ?>" target="_self" class="icon_title" style="color: #ffffff; font-weight: 400;"<?php echo $download ? ' download rel="nofollow"' : ''; ?>><?php echo esc_html( $label ); ?></a>
 					<?php else : ?>
 						<span class="icon_title" style="color: #ffffff; font-weight: 400;"><?php echo esc_html( $label ); ?></span>
 					<?php endif; ?>
@@ -83,13 +85,13 @@ $tapfolio_icon_link = static function ( $icon, $label, $href ) {
 	<?php
 };
 
-$tapfolio_square_link = static function ( $icon, $label, $href ) {
+$tapfolio_square_link = static function ( $icon, $label, $href, $download = false ) {
 	if ( '' === $href ) {
 		return;
 	}
 	?>
 	<span data-type="square" data-hover-bg-color="#ffffff" data-hover-icon-color="#000000" class="qode_icon_shortcode fa-stack q_font_awsome_icon_square fa-lg pull-left vc_hidden-lg vc_hidden-md vc_hidden-sm" style="border: 1px solid rgb(255, 255, 255); margin: 0 15px 0 0; border-radius: 0; background-color: rgb(37, 113, 184);">
-		<a itemprop="url" href="<?php echo esc_url( $href, array( 'mailto', 'tel' ) ); ?>" target="_self" aria-label="<?php echo esc_attr( $label ); ?>">
+		<a itemprop="url" href="<?php echo esc_url( $href, array( 'mailto', 'tel', 'http', 'https' ) ); ?>" target="_self" aria-label="<?php echo esc_attr( $label ); ?>"<?php echo $download ? ' download rel="nofollow"' : ''; ?>>
 			<i class="qode_icon_font_awesome fa <?php echo esc_attr( $icon ); ?> qode_icon_element" style="color: rgb(255, 255, 255);" aria-hidden="true"></i>
 		</a>
 	</span>
@@ -155,6 +157,11 @@ $tapfolio_address = implode( ' – ', array_filter( array( $tapfolio_contact['st
 
 							<?php if ( Tapfolio_Departments::MODE_BUTTON === $tapfolio['action']['mode'] ) : ?>
 								<a rel="nofollow" itemprop="url" class="<?php echo esc_attr( trim( 'qbutton white default ' . $tapfolio['action']['class'] ) ); ?>"<?php echo '' !== $tapfolio['action']['url'] ? ' href="' . esc_url( $tapfolio['action']['url'] ) . '"' : ' role="button" tabindex="0"'; ?>><?php echo esc_html( $tapfolio['action']['text'] ); ?></a>
+								<?php
+								if ( '' !== $tapfolio['vcard_url'] ) {
+									$tapfolio_icon_link( 'fa-address-card', $tapfolio['vcard_text'], $tapfolio['vcard_url'], true );
+								}
+								?>
 							<?php else : ?>
 								<?php
 								if ( '' !== $tapfolio_contact['email'] ) {
@@ -169,12 +176,16 @@ $tapfolio_address = implode( ' – ', array_filter( array( $tapfolio_contact['st
 								if ( $tapfolio_show['fax'] && '' !== $tapfolio_contact['fax'] ) {
 									$tapfolio_icon_link( 'fa-fax', $tapfolio_contact['fax'], '' );
 								}
+								if ( '' !== $tapfolio['vcard_url'] ) {
+									$tapfolio_icon_link( 'fa-address-card', $tapfolio['vcard_text'], $tapfolio['vcard_url'], true );
+								}
 
 								$tapfolio_square_link( 'fa-envelope', $tapfolio_contact['email'], $tapfolio['email_href'] );
 								$tapfolio_square_link( 'fa-phone', $tapfolio_contact['telefon'], $tapfolio['phone_href'] );
 								if ( $tapfolio_show['mobil'] ) {
 									$tapfolio_square_link( 'fa-mobile', $tapfolio_contact['mobil'], $tapfolio['mobil_href'] );
 								}
+								$tapfolio_square_link( 'fa-address-card', $tapfolio['vcard_text'], $tapfolio['vcard_url'], true );
 								?>
 							<?php endif; ?>
 						</div>

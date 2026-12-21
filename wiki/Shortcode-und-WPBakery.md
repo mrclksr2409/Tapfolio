@@ -20,6 +20,7 @@
 | `color_adresse` | | Hex-Farbe der Adresse |
 | `show_mobil` | `false` | Mobilnummer anzeigen |
 | `show_fax` | `false` | Faxnummer anzeigen |
+| `show_vcard` | `true` | Link „Kontakt speichern“ (vCard), wenn in den Einstellungen aktiviert |
 | `class` | | Zusätzliche CSS-Klassen |
 
 Der Betreff der E-Mail-Links ist der Titel der Seite, auf der die Karte steht.

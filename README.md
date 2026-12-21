@@ -22,6 +22,7 @@ Contact persons can optionally have their own pages and an overview page. Their 
 - **Departments** — department email, display "email and phone" or "button" with text, CSS class and optional link.
 - **URL settings** — URL slug (also nested, e.g. `team/contacts`), public pages on/off, overview page on/off. Permalinks are rebuilt automatically.
 - **Search engine indexing switch** — `noindex, nofollow` via robots meta tag and `X-Robots-Tag` header, removal from the WordPress, Yoast SEO and Rank Math sitemaps.
+- **vCard download** — a "Save contact" link on every card and a download in the admin list: vCard 3.0 with name, company, department, position, address, phone, mobile, fax, email, website and the portrait as photo. Imports on iPhone, Android, Outlook and macOS. Works even when public pages are off; never indexed.
 - **WPBakery element** — with dropdowns for contact persons and departments.
 - **Overridable template** — copy `templates/ansprechpartner.php` to `yourtheme/tapfolio/ansprechpartner.php`.
 - **Admin list** — portrait, email, phone and a click-to-copy shortcode column; shortcode column in the department list.
@@ -65,6 +66,7 @@ The plugin folder must be named `tapfolio` so updates are detected.
 | `color_adresse` | | Hex color of the address |
 | `show_mobil` | `false` | Mobile number |
 | `show_fax` | `false` | Fax number |
+| `show_vcard` | `true` | "Save contact" vCard link (when enabled in the settings) |
 | `class` | | Extra CSS classes |
 
 ## Hooks & Filters
@@ -77,6 +79,10 @@ The plugin folder must be named `tapfolio` so updates are detected.
 | `tapfolio_contact` | filter | Contact details array of a contact person, `( $contact, $post_id )` |
 | `tapfolio_template_data` | filter | Data passed to the template, `( $view, $atts )` |
 | `tapfolio_template` | filter | Template file path, `( $template, $view )` |
+| `tapfolio_vcard_enabled` | filter | `bool` — whether vCard downloads are offered |
+| `tapfolio_vcard_lines` | filter | vCard properties before folding, `( $lines, $contact, $department )` |
+
+The vCard URL of a contact person: `Tapfolio_VCard::url( $post_id )` (e.g. for a theme's single template).
 
 ## Development
 
@@ -99,6 +105,10 @@ git push origin v1.0.0
 The workflow `.github/workflows/release.yml` builds `tapfolio.zip` and attaches it to the release. The beta channel follows the `beta` branch; raise the version there to offer a beta update.
 
 ## Changelog
+
+### 1.1.0 — 2026-12-21
+
+- New: vCard download ("Save contact") on the contact person card, in the admin list and on the edit screen; settings tab *vCard* (on/off, portrait, country, link text); shortcode attribute `show_vcard`.
 
 ### 1.0.0 — 2026-12-21
 

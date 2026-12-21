@@ -78,6 +78,7 @@ class Tapfolio_WPBakery {
 					self::color( 'color_adresse', __( 'Address text color', 'tapfolio' ) ),
 					self::dropdown( 'show_mobil', __( 'Show mobile number', 'tapfolio' ), $hide_show ),
 					self::dropdown( 'show_fax', __( 'Show fax number', 'tapfolio' ), $hide_show ),
+					self::dropdown( 'show_vcard', __( 'Show vCard download', 'tapfolio' ), $show_hide ),
 					array(
 						'type'       => 'textfield',
 						'heading'    => __( 'Extra CSS class', 'tapfolio' ),
