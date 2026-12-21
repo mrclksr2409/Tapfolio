@@ -1,0 +1,659 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Tapfolio package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Tapfolio 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/mrclksr2409/Tapfolio/issues\n"
+"POT-Creation-Date: 2026-12-21 15:10+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: includes/admin/class-tapfolio-admin.php:64
+msgid "Tapfolio Settings"
+msgstr ""
+
+#: includes/admin/class-tapfolio-admin.php:65
+#: includes/admin/class-tapfolio-admin.php:97
+msgid "Settings"
+msgstr ""
+
+#. translators: %s: comma-separated ACF field group titles.
+#: includes/admin/class-tapfolio-admin.php:135
+#, php-format
+msgid ""
+"Tapfolio now manages the contact details itself. Please deactivate the ACF "
+"field group(s) %s for contact persons; the existing data is kept and read by "
+"Tapfolio."
+msgstr ""
+
+#: includes/admin/class-tapfolio-admin.php:151
+#: includes/class-tapfolio-post-type.php:57
+msgid "Portrait"
+msgstr ""
+
+#: includes/admin/class-tapfolio-admin.php:155
+#: includes/class-tapfolio-fields.php:92
+msgid "Email"
+msgstr ""
+
+#: includes/admin/class-tapfolio-admin.php:156
+#: includes/class-tapfolio-fields.php:77 includes/class-tapfolio-fields.php:112
+msgid "Phone"
+msgstr ""
+
+#: includes/admin/class-tapfolio-admin.php:157
+#: includes/admin/class-tapfolio-admin.php:199
+#: includes/admin/views/settings-help.php:30
+#: includes/class-tapfolio-departments.php:282
+msgid "Shortcode"
+msgstr ""
+
+#: includes/admin/class-tapfolio-admin.php:184
+msgid "Click to copy"
+msgstr ""
+
+#: includes/admin/class-tapfolio-admin.php:196
+msgid "URL"
+msgstr ""
+
+#: includes/admin/class-tapfolio-admin.php:197
+msgid "Search Engines"
+msgstr ""
+
+#: includes/admin/class-tapfolio-admin.php:198
+#: includes/admin/views/settings-misc.php:14
+msgid "Updates"
+msgstr ""
+
+#: includes/admin/class-tapfolio-admin.php:225
+#: includes/class-tapfolio-wpbakery.php:52
+msgid "Tapfolio"
+msgstr ""
+
+#: includes/admin/class-tapfolio-admin.php:226
+msgid "Contact persons, departments and their pages"
+msgstr ""
+
+#: includes/admin/class-tapfolio-admin.php:231
+msgid "Contact persons"
+msgstr ""
+
+#: includes/admin/class-tapfolio-admin.php:235
+#: includes/class-tapfolio-post-type.php:104
+msgid "Departments"
+msgstr ""
+
+#: includes/admin/views/settings-general.php:18
+msgid "Pages of the contact persons"
+msgstr ""
+
+#: includes/admin/views/settings-general.php:19
+msgid ""
+"Contact persons can have their own pages and an overview page in addition to "
+"the shortcode."
+msgstr ""
+
+#: includes/admin/views/settings-general.php:25
+msgid "Public pages"
+msgstr ""
+
+#: includes/admin/views/settings-general.php:27
+msgid "Contact persons have their own page"
+msgstr ""
+
+#: includes/admin/views/settings-general.php:28
+msgid ""
+"Off: contact persons are only shown through the shortcode; their URLs return "
+"404."
+msgstr ""
+
+#: includes/admin/views/settings-general.php:32
+msgid "URL slug"
+msgstr ""
+
+#: includes/admin/views/settings-general.php:35
+msgid ""
+"Lowercase letters, digits and hyphens; use \"/\" for nested paths (e.g. "
+"\"team/contacts\"). The permalinks are updated automatically when you save."
+msgstr ""
+
+#: includes/admin/views/settings-general.php:39
+msgid "Overview page"
+msgstr ""
+
+#: includes/admin/views/settings-general.php:41
+msgid "Show all contact persons under the URL slug"
+msgstr ""
+
+#: includes/admin/views/settings-help.php:13
+msgid "ID of the contact person (see the list of contact persons)."
+msgstr ""
+
+#: includes/admin/views/settings-help.php:14
+msgid ""
+"ID or slug of a department: shows a random contact person of it, with the "
+"department's email and display. Takes precedence over ansprechpartner_id."
+msgstr ""
+
+#: includes/admin/views/settings-help.php:15
+msgid "true / false – name (default: true)."
+msgstr ""
+
+#: includes/admin/views/settings-help.php:16
+msgid "Hex color of the name, e.g. #ffffff."
+msgstr ""
+
+#: includes/admin/views/settings-help.php:17
+msgid "true / false – position (default: false)."
+msgstr ""
+
+#: includes/admin/views/settings-help.php:18
+msgid "true / false – company (default: false)."
+msgstr ""
+
+#: includes/admin/views/settings-help.php:19
+msgid "true / false – separator line (default: true)."
+msgstr ""
+
+#: includes/admin/views/settings-help.php:20
+msgid "Hex color of the separator."
+msgstr ""
+
+#: includes/admin/views/settings-help.php:21
+msgid "true / false – address (default: true)."
+msgstr ""
+
+#: includes/admin/views/settings-help.php:22
+msgid "Hex color of the address."
+msgstr ""
+
+#: includes/admin/views/settings-help.php:23
+msgid "true / false – mobile number (default: false)."
+msgstr ""
+
+#: includes/admin/views/settings-help.php:24
+msgid "true / false – fax number (default: false)."
+msgstr ""
+
+#: includes/admin/views/settings-help.php:25
+msgid "Extra CSS classes of the wrapper."
+msgstr ""
+
+#: includes/admin/views/settings-help.php:31
+msgid ""
+"Also available as the element \"Contact Person\" in WPBakery (category "
+"Tapfolio)."
+msgstr ""
+
+#: includes/admin/views/settings-help.php:43
+msgid ""
+"The theme can override the markup by copying templates/ansprechpartner.php "
+"to yourtheme/tapfolio/ansprechpartner.php."
+msgstr ""
+
+#: includes/admin/views/settings-misc.php:18
+msgid "Update channel"
+msgstr ""
+
+#: includes/admin/views/settings-misc.php:21
+msgid "Stable (GitHub releases)"
+msgstr ""
+
+#: includes/admin/views/settings-misc.php:22
+msgid "Beta (beta branch)"
+msgstr ""
+
+#: includes/admin/views/settings-misc.php:24
+msgid ""
+"The beta channel offers updates from the current state of the beta branch. "
+"These versions may be unstable — do not use it on production sites. "
+"Switching back to stable does not downgrade: the next stable release is "
+"installed once its version is higher."
+msgstr ""
+
+#: includes/admin/views/settings-seo.php:16
+msgid "Google & other search engines"
+msgstr ""
+
+#: includes/admin/views/settings-seo.php:17
+msgid ""
+"Controls whether the pages of the contact persons may appear in search "
+"results."
+msgstr ""
+
+#: includes/admin/views/settings-seo.php:19
+msgid "Indexed"
+msgstr ""
+
+#: includes/admin/views/settings-seo.php:20
+msgid "Not indexed"
+msgstr ""
+
+#: includes/admin/views/settings-seo.php:25
+msgid ""
+"Public pages are switched off, so there is nothing to index. The setting "
+"applies as soon as they are switched on again."
+msgstr ""
+
+#: includes/admin/views/settings-seo.php:29
+msgid ""
+"The whole site is hidden from search engines (Settings → Reading). That "
+"overrides this setting."
+msgstr ""
+
+#: includes/admin/views/settings-seo.php:34
+msgid "Indexing"
+msgstr ""
+
+#: includes/admin/views/settings-seo.php:36
+msgid "Allow Google and other search engines to index contact person pages"
+msgstr ""
+
+#: includes/admin/views/settings-seo.php:37
+msgid ""
+"Off: single pages and the overview page get \"noindex, nofollow\" (meta tag "
+"and X-Robots-Tag header) and are removed from the XML sitemap. Works with "
+"the WordPress sitemap, Yoast SEO and Rank Math. Pages that are already "
+"indexed disappear from Google after the next crawl."
+msgstr ""
+
+#: includes/class-tapfolio-departments.php:168
+msgid "Department email"
+msgstr ""
+
+#: includes/class-tapfolio-departments.php:170
+msgid ""
+"Shown instead of the contact person's email when the shortcode selects this "
+"department. Empty: the email of the contact person is used."
+msgstr ""
+
+#: includes/class-tapfolio-departments.php:173
+msgid "Display"
+msgstr ""
+
+#: includes/class-tapfolio-departments.php:176
+msgid "Email and phone"
+msgstr ""
+
+#: includes/class-tapfolio-departments.php:177
+msgid "Button"
+msgstr ""
+
+#: includes/class-tapfolio-departments.php:179
+msgid ""
+"What appears below the address when the shortcode selects this department."
+msgstr ""
+
+#: includes/class-tapfolio-departments.php:182
+msgid "Button text"
+msgstr ""
+
+#: includes/class-tapfolio-departments.php:184
+msgid "E.g. \"Apply now\". Only used with the display \"Button\"."
+msgstr ""
+
+#: includes/class-tapfolio-departments.php:187
+msgid "Button CSS class"
+msgstr ""
+
+#: includes/class-tapfolio-departments.php:189
+msgid ""
+"Extra CSS classes, e.g. to open a popup form of the theme. Separate several "
+"with spaces."
+msgstr ""
+
+#: includes/class-tapfolio-departments.php:192
+msgid "Button link"
+msgstr ""
+
+#: includes/class-tapfolio-departments.php:194
+msgid ""
+"Optional. Without a link the button only triggers its CSS class (e.g. a "
+"popup)."
+msgstr ""
+
+#: includes/class-tapfolio-fields.php:31
+msgid "First name"
+msgstr ""
+
+#: includes/class-tapfolio-fields.php:38
+msgid "Last name"
+msgstr ""
+
+#: includes/class-tapfolio-fields.php:45
+msgid "Company"
+msgstr ""
+
+#: includes/class-tapfolio-fields.php:50
+msgid "Position"
+msgstr ""
+
+#: includes/class-tapfolio-fields.php:55
+msgid "Street"
+msgstr ""
+
+#: includes/class-tapfolio-fields.php:60
+msgid "Postcode"
+msgstr ""
+
+#: includes/class-tapfolio-fields.php:66
+msgid "City"
+msgstr ""
+
+#: includes/class-tapfolio-fields.php:72
+msgid "State"
+msgstr ""
+
+#: includes/class-tapfolio-fields.php:82
+msgid "Mobile"
+msgstr ""
+
+#: includes/class-tapfolio-fields.php:87
+msgid "Fax"
+msgstr ""
+
+#: includes/class-tapfolio-fields.php:97
+msgid "Website"
+msgstr ""
+
+#: includes/class-tapfolio-fields.php:110
+msgid "Contact"
+msgstr ""
+
+#: includes/class-tapfolio-fields.php:111
+msgid "Address"
+msgstr ""
+
+#: includes/class-tapfolio-fields.php:113
+msgid "Email & Web"
+msgstr ""
+
+#: includes/class-tapfolio-fields.php:183
+msgid "Contact Details"
+msgstr ""
+
+#: includes/class-tapfolio-fields.php:228
+msgid "Shortcode:"
+msgstr ""
+
+#: includes/class-tapfolio-fields.php:296
+msgid "Name (filled in automatically if left empty)"
+msgstr ""
+
+#: includes/class-tapfolio-options.php:153
+msgid "The URL slug must not be empty. The previous value was kept."
+msgstr ""
+
+#. translators: %s: URL slug.
+#: includes/class-tapfolio-options.php:160
+#, php-format
+msgid ""
+"A page with the path \"%s\" already exists. The contact person archive may "
+"hide it."
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:41
+msgctxt "post type general name"
+msgid "Contact Persons"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:42
+msgctxt "post type singular name"
+msgid "Contact Person"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:43
+#: includes/class-tapfolio-post-type.php:67
+msgid "Contact Persons"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:44
+#: includes/class-tapfolio-wpbakery.php:47
+msgid "Contact Person"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:45
+msgid "Contact Person Archive"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:46
+msgid "All Contact Persons"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:47
+msgid "Add New Contact Person"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:48
+msgid "Add New"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:49
+msgid "New Contact Person"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:50
+msgid "Edit Contact Person"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:51
+msgid "Update Contact Person"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:52
+msgid "View Contact Person"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:53
+msgid "View Contact Persons"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:54
+msgid "Search Contact Persons"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:55
+msgid "No contact persons found."
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:56
+msgid "No contact persons found in Trash."
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:58
+msgid "Set portrait"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:59
+msgid "Remove portrait"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:60
+msgid "Use as portrait"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:61
+msgid "Contact persons list"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:62
+msgid "Contact persons list navigation"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:63
+msgid "Filter contact persons list"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:102
+msgctxt "taxonomy general name"
+msgid "Departments"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:103
+msgctxt "taxonomy singular name"
+msgid "Department"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:105
+msgid "All Departments"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:106
+msgid "New Department Name"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:107
+msgid "Add New Department"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:108
+msgid "Edit Department"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:109
+msgid "Update Department"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:110
+msgid "View Department"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:111
+msgid "Separate departments with commas"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:112
+msgid "Add or remove departments"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:113
+msgid "Choose from the most used departments"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:114
+msgid "Popular Departments"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:115
+msgid "Search Departments"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:116
+msgid "No departments found."
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:117
+msgid "No departments"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:118
+msgid "Departments list"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:119
+msgid "Departments list navigation"
+msgstr ""
+
+#: includes/class-tapfolio-post-type.php:120
+msgid "&larr; Go to Departments"
+msgstr ""
+
+#: includes/class-tapfolio-wpbakery.php:37
+#: includes/class-tapfolio-wpbakery.php:42
+msgid "Show"
+msgstr ""
+
+#: includes/class-tapfolio-wpbakery.php:38
+#: includes/class-tapfolio-wpbakery.php:41
+msgid "Hide"
+msgstr ""
+
+#: includes/class-tapfolio-wpbakery.php:48
+msgid "Contact person card (Tapfolio)"
+msgstr ""
+
+#: includes/class-tapfolio-wpbakery.php:56
+msgid "Contact person"
+msgstr ""
+
+#: includes/class-tapfolio-wpbakery.php:59
+#: includes/class-tapfolio-wpbakery.php:68
+msgid "Selection"
+msgstr ""
+
+#: includes/class-tapfolio-wpbakery.php:64
+msgid "Department"
+msgstr ""
+
+#: includes/class-tapfolio-wpbakery.php:67
+msgid ""
+"Shows a random contact person of the department. Takes precedence over the "
+"contact person selection."
+msgstr ""
+
+#: includes/class-tapfolio-wpbakery.php:71
+msgid "Show first and last name"
+msgstr ""
+
+#: includes/class-tapfolio-wpbakery.php:72
+msgid "Name text color"
+msgstr ""
+
+#: includes/class-tapfolio-wpbakery.php:73
+msgid "Show position"
+msgstr ""
+
+#: includes/class-tapfolio-wpbakery.php:74
+msgid "Show company"
+msgstr ""
+
+#: includes/class-tapfolio-wpbakery.php:75
+msgid "Show separator"
+msgstr ""
+
+#: includes/class-tapfolio-wpbakery.php:76
+msgid "Separator color"
+msgstr ""
+
+#: includes/class-tapfolio-wpbakery.php:77
+msgid "Show address"
+msgstr ""
+
+#: includes/class-tapfolio-wpbakery.php:78
+msgid "Address text color"
+msgstr ""
+
+#: includes/class-tapfolio-wpbakery.php:79
+msgid "Show mobile number"
+msgstr ""
+
+#: includes/class-tapfolio-wpbakery.php:80
+msgid "Show fax number"
+msgstr ""
+
+#: includes/class-tapfolio-wpbakery.php:83
+msgid "Extra CSS class"
+msgstr ""
+
+#: includes/class-tapfolio-wpbakery.php:85
+#: includes/class-tapfolio-wpbakery.php:106
+#: includes/class-tapfolio-wpbakery.php:122
+msgid "Design"
+msgstr ""
+
+#: includes/class-tapfolio-wpbakery.php:132
+msgid "— Select —"
+msgstr ""
+
+#: includes/class-tapfolio-wpbakery.php:159
+msgid "— None —"
+msgstr ""

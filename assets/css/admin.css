@@ -1,0 +1,79 @@
+/* Tapfolio – contact details meta box and department fields. */
+
+.tapfolio-fields__group {
+	margin: 0 0 16px;
+	padding: 0;
+	border: 0;
+}
+
+.tapfolio-fields__group legend {
+	margin-bottom: 4px;
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.tapfolio-fields__grid {
+	display: grid;
+	grid-template-columns: repeat(6, minmax(0, 1fr));
+	gap: 0 12px;
+}
+
+.tapfolio-fields__field {
+	grid-column: span 6;
+	margin: 6px 0;
+}
+
+.tapfolio-fields__field--half {
+	grid-column: span 3;
+}
+
+.tapfolio-fields__field--third {
+	grid-column: span 2;
+}
+
+.tapfolio-fields__field--two-thirds {
+	grid-column: span 4;
+}
+
+.tapfolio-fields__field label {
+	display: block;
+	margin-bottom: 4px;
+}
+
+.tapfolio-fields__field .required {
+	color: #d63638;
+}
+
+.tapfolio-fields__shortcode {
+	margin: 8px 0 0;
+	color: #646970;
+}
+
+@media (max-width: 782px) {
+	.tapfolio-fields__field {
+		grid-column: span 6 !important;
+	}
+}
+
+.column-tapfolio_portrait {
+	width: 56px;
+}
+
+.tapfolio-portrait {
+	width: 48px;
+	height: 48px;
+	object-fit: cover;
+	border-radius: 50%;
+}
+
+.tapfolio-copy {
+	cursor: copy;
+}
+
+.tapfolio-copy.is-copied {
+	background: #d1e7dd;
+}
+
+.tapfolio-term-field.is-hidden {
+	display: none;
+}
