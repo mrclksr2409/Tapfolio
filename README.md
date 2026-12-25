@@ -1,16 +1,16 @@
 # Tapfolio
 
-> Contact persons for WordPress — with departments, a shortcode, a WPBakery element, a configurable URL and a switch for search engine indexing.
+> Contact persons for WordPress — with departments, their own pages, a vCard download, a configurable URL and a switch for search engine indexing.
 
 [![License: GPL v2+](https://img.shields.io/badge/License-GPL%20v2+-blue.svg)](https://www.gnu.org/licenses/gpl-2.0)
 ![WordPress](https://img.shields.io/badge/WordPress-6.0%2B-blue)
 ![PHP](https://img.shields.io/badge/PHP-7.4%2B-purple)
 
-**Documentation (German):** setup, settings, shortcode reference and migration in the [Tapfolio Wiki](https://github.com/mrclksr2409/Tapfolio/wiki).
+**Documentation (German):** setup, settings and migration in the [Tapfolio Wiki](https://github.com/mrclksr2409/Tapfolio/wiki).
 
 ## Description
 
-Tapfolio manages the contact persons (*Ansprechpartner*) of a company website: name, position, address, phone, email and portrait, grouped into departments (*Abteilungen*). A contact person card is placed on any page with the shortcode `[tapfolio]` or the WPBakery element *Contact Person*. A department can pick a random contact person, show a department email instead of the personal one, or show a button (e.g. "Apply now") that opens a form of the theme.
+Tapfolio manages the contact persons (*Ansprechpartner*) of a company website: name, position, address, phone, email and portrait, grouped into departments (*Abteilungen*). The theme displays a contact person (template `single-ansprechpartner.php`); `Tapfolio_Fields::get_contact()` and `Tapfolio_VCard::url()` provide the data.
 
 Contact persons can optionally have their own pages and an overview page. Their URL slug and whether Google may index them are set in the plugin settings.
 
@@ -18,14 +18,11 @@ Contact persons can optionally have their own pages and an overview page. Their 
 
 - **Post type `ansprechpartner` and taxonomy `abteilung`** — compatible with existing data; contact details are stored under the same meta keys the former ACF field group used, so no migration is needed.
 - **Own contact fields, no ACF required** — first name, last name, company, position, street, postcode, city, state, phone, mobile, fax, email, website. The title is filled in from the name automatically.
-- **Shortcode `[tapfolio]`** — by contact person ID or by department (ID or slug, random person), with switches and colors for name, position, company, separator, address, mobile and fax.
-- **Departments** — department email, display "email and phone" or "button" with text, CSS class and optional link.
+- **Departments** — group contact persons; the department appears in the vCard. A department email can replace the personal one (`&abteilung=ID` in the vCard link).
 - **URL settings** — URL slug (also nested, e.g. `team/contacts`), public pages on/off, overview page on/off (off: no list of all contact persons by URL, feed or site search). Permalinks are rebuilt automatically.
 - **Search engine indexing switch** — `noindex, nofollow` via robots meta tag and `X-Robots-Tag` header, removal from the WordPress, Yoast SEO and Rank Math sitemaps.
-- **vCard download** — a "Save contact" link on every card and a download in the admin list: vCard 3.0 with name, company, department, position, address, phone, mobile, fax, email, website and the portrait as photo. Imports on iPhone, Android, Outlook and macOS. Works even when public pages are off; never indexed.
-- **WPBakery element** — with dropdowns for contact persons and departments.
-- **Overridable template** — copy `templates/ansprechpartner.php` to `yourtheme/tapfolio/ansprechpartner.php`.
-- **Admin list** — portrait, email, phone and a click-to-copy shortcode column; shortcode column in the department list.
+- **vCard download** — a download link for the theme and in the admin list: vCard 3.0 with name, company, department, position, address, phone, mobile, fax, email, website and the portrait as photo. Imports on iPhone, Android, Outlook and macOS. Works even when public pages are off; never indexed.
+- **Admin list** — portrait, email, phone and a download of the vCard.
 - **Unified admin design** — the settings page uses the bundled WP-Backend UI design system.
 - **Updates from GitHub** — stable (releases of `main`) or beta channel (`beta` branch) via Plugin Update Checker.
 - German translation included (`de_DE` and `de_DE_formal`).
@@ -34,7 +31,7 @@ Contact persons can optionally have their own pages and an overview page. Their 
 
 - WordPress 6.0+
 - PHP 7.4+
-- Optional: WPBakery Page Builder (for the element), Yoast SEO / Rank Math (sitemap and robots integration)
+- Optional: Yoast SEO / Rank Math (sitemap and robots integration)
 
 ## Installation
 
@@ -44,31 +41,6 @@ Contact persons can optionally have their own pages and an overview page. Their 
 
 The plugin folder must be named `tapfolio` so updates are detected.
 
-## Usage
-
-```text
-[tapfolio ansprechpartner_id="123"]
-[tapfolio abteilung="12"]
-[tapfolio abteilung="sales" color_vorname_name="#ffffff" show_position="true"]
-```
-
-| Attribute | Default | Description |
-|---|---|---|
-| `ansprechpartner_id` | | Contact person ID |
-| `abteilung` | | Department ID or slug (random contact person, takes precedence) |
-| `show_vorname_name` | `true` | Name |
-| `color_vorname_name` | | Hex color of the name |
-| `show_position` | `false` | Position |
-| `show_firma` | `false` | Company |
-| `show_separator` | `true` | Separator line |
-| `color_separator` | | Hex color of the separator |
-| `show_adresse` | `true` | Address |
-| `color_adresse` | | Hex color of the address |
-| `show_mobil` | `false` | Mobile number |
-| `show_fax` | `false` | Fax number |
-| `show_vcard` | `true` | "Save contact" vCard link (when enabled in the settings) |
-| `class` | | Extra CSS classes |
-
 ## Hooks & Filters
 
 | Hook | Type | Description |
@@ -77,8 +49,6 @@ The plugin folder must be named `tapfolio` so updates are detected.
 | `tapfolio_post_type_args` | filter | Arguments of `register_post_type()` |
 | `tapfolio_taxonomy_args` | filter | Arguments of `register_taxonomy()` |
 | `tapfolio_contact` | filter | Contact details array of a contact person, `( $contact, $post_id )` |
-| `tapfolio_template_data` | filter | Data passed to the template, `( $view, $atts )` |
-| `tapfolio_template` | filter | Template file path, `( $template, $view )` |
 | `tapfolio_vcard_enabled` | filter | `bool` — whether vCard downloads are offered |
 | `tapfolio_vcard_lines` | filter | vCard properties before folding, `( $lines, $contact, $department )` |
 
@@ -105,6 +75,12 @@ git push origin v1.0.0
 The workflow `.github/workflows/release.yml` builds `tapfolio.zip` and attaches it to the release. The beta channel follows the `beta` branch; raise the version there to offer a beta update.
 
 ## Changelog
+
+### 2.0.0 — 2026-12-25
+
+- Removed: shortcode `[tapfolio]`, WPBakery element, card template `templates/ansprechpartner.php`, the settings tab *Shortcode* and the shortcode columns. The card was built for the former theme.
+- Removed: display and button settings of departments (only used by the card). Stored values stay in the database.
+- Contact persons, their pages, departments and vCards are unchanged.
 
 ### 1.2.1 — 2026-12-25
 

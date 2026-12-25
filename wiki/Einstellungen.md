@@ -6,7 +6,7 @@
 
 | Einstellung | Standard | Wirkung |
 |---|---|---|
-| **Öffentliche Seiten** | an | Jeder Ansprechpartner hat eine eigene Seite. Aus: Ansprechpartner erscheinen nur über den Shortcode, ihre URLs liefern 404. |
+| **Öffentliche Seiten** | an | Jeder Ansprechpartner hat eine eigene Seite. Aus: Ihre URLs liefern 404, vCard-Links funktionieren weiter. |
 | **URL-Slug** | `ansprechpartner` | Pfad der Einzelseiten und der Übersicht, z. B. `https://example.com/ansprechpartner/max-mustermann/`. Verschachtelt möglich: `team/kontakte`. |
 | **Übersichtsseite** | an | Alle Ansprechpartner unter dem Slug (Archiv des Themes). |
 
@@ -22,6 +22,3 @@ Siehe [Suchmaschinen](Suchmaschinen).
 
 Update-Kanal Stabil oder Beta, siehe [Updates](Updates).
 
-## Tab „Shortcode“
-
-Kurzreferenz aller Shortcode-Attribute, siehe [Shortcode und WPBakery](Shortcode-und-WPBakery).

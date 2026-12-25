@@ -4,7 +4,7 @@ Besucher speichern einen Ansprechpartner mit einem Tipp im Adressbuch – auf de
 
 ## Wo der Download erscheint
 
-- In der Ansprechpartner-Karte des Shortcodes bzw. WPBakery-Elements als Link **„Kontakt speichern“** (Desktop) und als Symbol (Smartphone). Abschaltbar pro Karte mit `show_vcard="false"`.
+- Auf der Seite des Ansprechpartners, wenn das Theme den Knopf **„Kontakt speichern“** ausgibt (siehe unten).
 - In der Admin-Liste der Ansprechpartner als Zeilenaktion **vCard herunterladen**.
 - Beim Bearbeiten eines Ansprechpartners unter den Kontaktdaten.
 
@@ -19,7 +19,7 @@ Die Adresse lautet `https://example.com/?tapfolio_vcard=123` (123 = ID). Sie fun
 | Position | Position |
 | Anschrift (geschäftlich) | Straße, PLZ, Ort, Bundesland, Land aus den Einstellungen |
 | Telefon (geschäftlich), Mobil, Fax | Telefonfelder |
-| E-Mail | E-Mail – bei Karten mit Abteilung die E-Mail der Abteilung |
+| E-Mail | E-Mail – bei Links mit `&abteilung=ID` die E-Mail der Abteilung |
 | Webseite | Webseite |
 | Foto | Portrait, quadratisch auf 400 × 400 px zugeschnitten |
 

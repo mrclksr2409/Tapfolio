@@ -16,7 +16,7 @@ $tapfolio_archive = Tapfolio_Options::public_pages() && $settings['has_archive']
 WPB_Admin_UI::card_start(
 	array(
 		'title'       => __( 'Pages of the contact persons', 'tapfolio' ),
-		'description' => __( 'Contact persons can have their own pages and an overview page in addition to the shortcode.', 'tapfolio' ),
+		'description' => __( 'Contact persons can have their own pages and an overview page.', 'tapfolio' ),
 	)
 );
 ?>
@@ -25,7 +25,7 @@ WPB_Admin_UI::card_start(
 		<th scope="row"><?php esc_html_e( 'Public pages', 'tapfolio' ); ?></th>
 		<td>
 			<?php echo WPB_Admin_UI::toggle( Tapfolio_Admin::field_name( 'public_pages' ), (bool) $settings['public_pages'], __( 'Contact persons have their own page', 'tapfolio' ), array( 'id' => 'tapfolio-public-pages' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped by the helper. ?>
-			<p class="description"><?php esc_html_e( 'Off: contact persons are only shown through the shortcode; their URLs return 404.', 'tapfolio' ); ?></p>
+			<p class="description"><?php esc_html_e( 'Off: the URLs of the contact persons return 404; vCard links keep working.', 'tapfolio' ); ?></p>
 		</td>
 	</tr>
 	<tr>

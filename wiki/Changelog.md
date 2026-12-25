@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.0.0 – 25.12.2026
+
+- Entfernt: Shortcode `[tapfolio]`, WPBakery-Element, Kartenvorlage, Einstellungs-Tab *Shortcode* und die Shortcode-Spalten.
+- Entfernt: Anzeige- und Button-Einstellungen der Abteilungen. Gespeicherte Werte bleiben in der Datenbank.
+- Ansprechpartner, ihre Seiten, Abteilungen und vCards sind unverändert.
+
+## 1.2.1 – 25.12.2026
+
+- Behoben: Bei abgeschalteter Übersichtsseite zeigte die Liste „Alle Ansprechpartner“ Blogbeiträge.
+
+## 1.2.0 – 25.12.2026
+
+- Behoben: Bei abgeschalteter Übersichtsseite war die Liste aller Ansprechpartner über `/?post_type=ansprechpartner` noch abrufbar, jetzt 404. Sie erscheinen dann auch nicht mehr in der Website-Suche.
+- Neu: Übersetzung für „Deutsch (Sie)“.
+
 ## 1.1.0 – 21.12.2026
 
 - Neu: vCard-Download („Kontakt speichern“) in der Ansprechpartner-Karte, in der Admin-Liste und beim Bearbeiten; Einstellungs-Tab *vCard* (an/aus, Portrait, Land, Linktext); Shortcode-Attribut `show_vcard`.

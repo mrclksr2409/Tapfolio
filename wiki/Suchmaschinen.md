@@ -15,8 +15,6 @@ Die `robots.txt` wird bewusst **nicht** geändert: Eine gesperrte URL darf Googl
 
 Bereits indexierte Seiten verschwinden nach dem nächsten Crawl. Schneller geht es über die Google Search Console (URL-Prüfung bzw. „Entfernen“).
 
-Seiten, auf denen nur der **Shortcode** steht, sind davon nicht betroffen – deren Indexierung steuert die jeweilige Seite.
-
 Ist die ganze Website unter **Einstellungen → Lesen** für Suchmaschinen gesperrt, hat das Vorrang; die Einstellungsseite weist darauf hin.
 
 Für Entwickler: Filter `tapfolio_indexable`.

@@ -143,7 +143,7 @@ class Tapfolio_VCard {
 	 * Build the vCard.
 	 *
 	 * @param int          $post_id    Contact person ID.
-	 * @param WP_Term|null $department Department selected by the shortcode (its email replaces the personal one).
+	 * @param WP_Term|null $department Department given in the link (its email replaces the personal one).
 	 * @return string vCard with CRLF line endings.
 	 */
 	public static function build( $post_id, $department = null ) {

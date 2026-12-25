@@ -44,8 +44,6 @@ final class Tapfolio {
 		Tapfolio_Departments::init();
 		Tapfolio_SEO::init();
 		Tapfolio_VCard::init();
-		Tapfolio_Shortcode::init();
-		Tapfolio_WPBakery::init();
 		Tapfolio_Installer::init();
 
 		if ( is_admin() ) {

@@ -224,13 +224,9 @@ class Tapfolio_Fields {
 		}
 		echo '</div>';
 
-		if ( 'auto-draft' !== $post->post_status ) {
-			echo '<p class="tapfolio-fields__shortcode">' . esc_html__( 'Shortcode:', 'tapfolio' ) . ' <code class="tapfolio-copy">' . esc_html( Tapfolio_Shortcode::example( $post->ID ) ) . '</code>';
-			$vcard = 'publish' === $post->post_status ? Tapfolio_VCard::url( $post->ID ) : '';
-			if ( '' !== $vcard ) {
-				echo ' · <a href="' . esc_url( $vcard ) . '" download>' . esc_html__( 'Download vCard', 'tapfolio' ) . '</a>';
-			}
-			echo '</p>';
+		$vcard = 'publish' === $post->post_status ? Tapfolio_VCard::url( $post->ID ) : '';
+		if ( '' !== $vcard ) {
+			echo '<p class="tapfolio-fields__vcard"><a href="' . esc_url( $vcard ) . '" download>' . esc_html__( 'Download vCard', 'tapfolio' ) . '</a></p>';
 		}
 	}
 

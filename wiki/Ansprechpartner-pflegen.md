@@ -16,6 +16,4 @@ Die Box **Kontaktdaten** enthält:
 - Bleibt der **Titel** leer, setzt Tapfolio ihn aus Vorname und Name.
 - Das **Portrait** ist das Beitragsbild (rechte Seitenleiste).
 - Die **Abteilungen** werden ebenfalls rechts zugeordnet.
-- Nach dem ersten Speichern steht unter den Feldern der passende Shortcode.
-
-In der Liste der Ansprechpartner zeigt die Spalte **Shortcode** den fertigen Shortcode – ein Klick kopiert ihn.
+- Nach dem Veröffentlichen steht unter den Feldern der Link zum Herunterladen der vCard.

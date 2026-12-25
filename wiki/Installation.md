@@ -9,6 +9,6 @@ Der Plugin-Ordner muss `tapfolio` heißen, sonst werden Updates nicht erkannt.
 ## Voraussetzungen
 
 - WordPress 6.0 oder neuer, PHP 7.4 oder neuer
-- Optional: WPBakery Page Builder (Element „Ansprechpartner“), Yoast SEO oder Rank Math (Sitemap/Robots)
+- Optional: Yoast SEO oder Rank Math (Sitemap/Robots)
 
 ACF wird **nicht** benötigt. Wenn du vom alten Code kommst, lies [Umstieg vom alten Code](Umstieg-vom-alten-Code).

@@ -44,7 +44,7 @@
 	color: #d63638;
 }
 
-.tapfolio-fields__shortcode {
+.tapfolio-fields__vcard {
 	margin: 8px 0 0;
 	color: #646970;
 }
@@ -64,16 +64,4 @@
 	height: 48px;
 	object-fit: cover;
 	border-radius: 50%;
-}
-
-.tapfolio-copy {
-	cursor: copy;
-}
-
-.tapfolio-copy.is-copied {
-	background: #d1e7dd;
-}
-
-.tapfolio-term-field.is-hidden {
-	display: none;
 }

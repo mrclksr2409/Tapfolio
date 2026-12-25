@@ -23,7 +23,7 @@ WPB_Admin_UI::card_start(
 		<th scope="row"><?php esc_html_e( 'Download', 'tapfolio' ); ?></th>
 		<td>
 			<?php echo WPB_Admin_UI::toggle( Tapfolio_Admin::field_name( 'vcard_enabled' ), (bool) $settings['vcard_enabled'], __( 'Offer a vCard (.vcf) for every published contact person', 'tapfolio' ), array( 'id' => 'tapfolio-vcard-enabled' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped by the helper. ?>
-			<p class="description"><?php esc_html_e( 'Adds a "Save contact" link to the contact person card. The vCard contains name, company, department, position, address, phone, mobile, fax, email, website and portrait. Works even when public pages are switched off; vCard links are never indexed.', 'tapfolio' ); ?></p>
+			<p class="description"><?php esc_html_e( 'The theme can show the download as a "Save contact" button on the page of a contact person. The vCard contains name, company, department, position, address, phone, mobile, fax, email, website and portrait. Works even when public pages are switched off; vCard links are never indexed.', 'tapfolio' ); ?></p>
 		</td>
 	</tr>
 	<tr>

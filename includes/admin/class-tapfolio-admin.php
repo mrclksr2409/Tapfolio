@@ -110,7 +110,6 @@ class Tapfolio_Admin {
 			return;
 		}
 		wp_enqueue_style( 'tapfolio-admin', TAPFOLIO_URL . 'assets/css/admin.css', array(), TAPFOLIO_VERSION );
-		wp_enqueue_script( 'tapfolio-admin', TAPFOLIO_URL . 'assets/js/admin.js', array(), TAPFOLIO_VERSION, true );
 	}
 
 	/**
@@ -153,9 +152,8 @@ class Tapfolio_Admin {
 			}
 			$new[ $key ] = $label;
 			if ( 'title' === $key ) {
-				$new['tapfolio_email']     = __( 'Email', 'tapfolio' );
-				$new['tapfolio_phone']     = __( 'Phone', 'tapfolio' );
-				$new['tapfolio_shortcode'] = __( 'Shortcode', 'tapfolio' );
+				$new['tapfolio_email'] = __( 'Email', 'tapfolio' );
+				$new['tapfolio_phone'] = __( 'Phone', 'tapfolio' );
 			}
 		}
 		return $new;
@@ -180,9 +178,6 @@ class Tapfolio_Admin {
 			case 'tapfolio_phone':
 				$phone = (string) get_post_meta( $post_id, 'telefon_rufnummer', true );
 				echo '' === $phone ? '—' : esc_html( $phone );
-				break;
-			case 'tapfolio_shortcode':
-				echo '<code class="tapfolio-copy" title="' . esc_attr__( 'Click to copy', 'tapfolio' ) . '">' . esc_html( Tapfolio_Shortcode::example( $post_id ) ) . '</code>';
 				break;
 		}
 	}
@@ -216,7 +211,6 @@ class Tapfolio_Admin {
 			'seo'     => __( 'Search Engines', 'tapfolio' ),
 			'vcard'   => __( 'vCard', 'tapfolio' ),
 			'misc'    => __( 'Updates', 'tapfolio' ),
-			'help'    => __( 'Shortcode', 'tapfolio' ),
 		);
 	}
 
@@ -268,16 +262,12 @@ class Tapfolio_Admin {
 			)
 		);
 
-		if ( 'help' === $tab ) {
-			include TAPFOLIO_DIR . 'includes/admin/views/settings-help.php';
-		} else {
-			echo '<form method="post" action="options.php">';
-			settings_fields( 'tapfolio' );
-			echo '<input type="hidden" name="' . esc_attr( Tapfolio_Options::OPTION ) . '[_tab]" value="' . esc_attr( $tab ) . '" />';
-			include TAPFOLIO_DIR . 'includes/admin/views/settings-' . $tab . '.php';
-			submit_button();
-			echo '</form>';
-		}
+		echo '<form method="post" action="options.php">';
+		settings_fields( 'tapfolio' );
+		echo '<input type="hidden" name="' . esc_attr( Tapfolio_Options::OPTION ) . '[_tab]" value="' . esc_attr( $tab ) . '" />';
+		include TAPFOLIO_DIR . 'includes/admin/views/settings-' . $tab . '.php';
+		submit_button();
+		echo '</form>';
 
 		echo '</div>';
 	}
