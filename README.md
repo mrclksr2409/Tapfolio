@@ -20,7 +20,7 @@ Contact persons can optionally have their own pages and an overview page. Their 
 - **Own contact fields, no ACF required** — first name, last name, company, position, street, postcode, city, state, phone, mobile, fax, email, website. The title is filled in from the name automatically.
 - **Shortcode `[tapfolio]`** — by contact person ID or by department (ID or slug, random person), with switches and colors for name, position, company, separator, address, mobile and fax.
 - **Departments** — department email, display "email and phone" or "button" with text, CSS class and optional link.
-- **URL settings** — URL slug (also nested, e.g. `team/contacts`), public pages on/off, overview page on/off. Permalinks are rebuilt automatically.
+- **URL settings** — URL slug (also nested, e.g. `team/contacts`), public pages on/off, overview page on/off (off: no list of all contact persons by URL, feed or site search). Permalinks are rebuilt automatically.
 - **Search engine indexing switch** — `noindex, nofollow` via robots meta tag and `X-Robots-Tag` header, removal from the WordPress, Yoast SEO and Rank Math sitemaps.
 - **vCard download** — a "Save contact" link on every card and a download in the admin list: vCard 3.0 with name, company, department, position, address, phone, mobile, fax, email, website and the portrait as photo. Imports on iPhone, Android, Outlook and macOS. Works even when public pages are off; never indexed.
 - **WPBakery element** — with dropdowns for contact persons and departments.
@@ -28,7 +28,7 @@ Contact persons can optionally have their own pages and an overview page. Their 
 - **Admin list** — portrait, email, phone and a click-to-copy shortcode column; shortcode column in the department list.
 - **Unified admin design** — the settings page uses the bundled WP-Backend UI design system.
 - **Updates from GitHub** — stable (releases of `main`) or beta channel (`beta` branch) via Plugin Update Checker.
-- German translation included.
+- German translation included (`de_DE` and `de_DE_formal`).
 
 ## Requirements
 
@@ -105,6 +105,12 @@ git push origin v1.0.0
 The workflow `.github/workflows/release.yml` builds `tapfolio.zip` and attaches it to the release. The beta channel follows the `beta` branch; raise the version there to offer a beta update.
 
 ## Changelog
+
+### 1.2.0 — 2026-12-25
+
+- Fixed: with the overview page off, `/?post_type=ansprechpartner` (also as feed or search) still listed all contact persons; it now returns 404. Single pages and vCards are unaffected.
+- Changed: with the overview page off, contact persons no longer appear in the site search.
+- New: translation for "German (formal)" (`de_DE_formal`), which was shown in English before.
 
 ### 1.1.0 — 2026-12-21
 

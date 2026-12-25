@@ -26,6 +26,7 @@ class Tapfolio_Post_Type {
 	public static function init() {
 		add_action( 'init', array( __CLASS__, 'register' ), 5 );
 		add_action( 'init', array( __CLASS__, 'maybe_flush' ), 99 );
+		add_action( 'parse_request', array( __CLASS__, 'block_listing' ) );
 	}
 
 	/**
@@ -36,6 +37,7 @@ class Tapfolio_Post_Type {
 	public static function register() {
 		$public = Tapfolio_Options::public_pages();
 		$slug   = Tapfolio_Options::get( 'slug' );
+		$listed = $public && Tapfolio_Options::get( 'has_archive' );
 
 		$labels = array(
 			'name'                  => _x( 'Contact Persons', 'post type general name', 'tapfolio' ),
@@ -70,7 +72,7 @@ class Tapfolio_Post_Type {
 			'hierarchical'        => false,
 			'public'              => $public,
 			'publicly_queryable'  => $public,
-			'exclude_from_search' => ! $public,
+			'exclude_from_search' => ! $listed, // Without an overview page, the site search must not list them either.
 			'show_ui'             => true,
 			'show_in_menu'        => true,
 			'menu_position'       => 10,
@@ -78,7 +80,7 @@ class Tapfolio_Post_Type {
 			'show_in_admin_bar'   => true,
 			'show_in_nav_menus'   => $public,
 			'can_export'          => true,
-			'has_archive'         => $public && Tapfolio_Options::get( 'has_archive' ) ? $slug : false,
+			'has_archive'         => $listed ? $slug : false,
 			'rewrite'             => $public ? array(
 				'slug'       => $slug,
 				'with_front' => true,
@@ -140,6 +142,33 @@ class Tapfolio_Post_Type {
 		 * @param array $tax_args Arguments for register_taxonomy().
 		 */
 		register_taxonomy( self::TAXONOMY, array( self::POST_TYPE ), apply_filters( 'tapfolio_taxonomy_args', $tax_args ) );
+	}
+
+	/**
+	 * Return 404 for lists of contact persons when the overview page is off.
+	 *
+	 * Without an archive, WordPress still answers /?post_type=ansprechpartner (also as feed or
+	 * search) with a list of all entries. Requests for a single contact person are not affected.
+	 *
+	 * @param WP $wp Current request.
+	 * @return void
+	 */
+	public static function block_listing( $wp ) {
+		$vars = $wp->query_vars;
+
+		if ( empty( $vars['post_type'] ) || ! in_array( self::POST_TYPE, (array) $vars['post_type'], true ) ) {
+			return;
+		}
+
+		$post_type = get_post_type_object( self::POST_TYPE );
+		if ( ! $post_type || $post_type->has_archive ) {
+			return;
+		}
+
+		$is_single = ! empty( $vars['name'] ) || ! empty( $vars[ self::POST_TYPE ] ) || ( isset( $vars['p'] ) && absint( $vars['p'] ) );
+		if ( ! $is_single ) {
+			$wp->query_vars = array( 'error' => '404' );
+		}
 	}
 
 	/**

@@ -3,7 +3,7 @@
  * Plugin Name:       Tapfolio
  * Plugin URI:        https://github.com/mrclksr2409/Tapfolio
  * Description:       Contact persons (Ansprechpartner) with departments, a shortcode and a WPBakery element. Configurable URL and search engine indexing.
- * Version:           1.1.0
+ * Version:           1.2.0
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Marcel Kaiser
@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'TAPFOLIO_VERSION', '1.1.0' );
+define( 'TAPFOLIO_VERSION', '1.2.0' );
 define( 'TAPFOLIO_DB_VERSION', '1' );
 define( 'TAPFOLIO_FILE', __FILE__ );
 define( 'TAPFOLIO_DIR', plugin_dir_path( __FILE__ ) );
