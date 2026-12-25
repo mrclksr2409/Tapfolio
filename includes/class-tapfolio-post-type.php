@@ -154,6 +154,11 @@ class Tapfolio_Post_Type {
 	 * @return void
 	 */
 	public static function block_listing( $wp ) {
+		// The list table in the admin (edit.php) runs through the same action.
+		if ( is_admin() ) {
+			return;
+		}
+
 		$vars = $wp->query_vars;
 
 		if ( empty( $vars['post_type'] ) || ! in_array( self::POST_TYPE, (array) $vars['post_type'], true ) ) {

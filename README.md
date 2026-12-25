@@ -106,6 +106,10 @@ The workflow `.github/workflows/release.yml` builds `tapfolio.zip` and attaches 
 
 ## Changelog
 
+### 1.2.1 — 2026-12-25
+
+- Fixed: with the overview page off, the admin list "All Contact Persons" showed blog posts instead of contact persons (since 1.2.0).
+
 ### 1.2.0 — 2026-12-25
 
 - Fixed: with the overview page off, `/?post_type=ansprechpartner` (also as feed or search) still listed all contact persons; it now returns 404. Single pages and vCards are unaffected.

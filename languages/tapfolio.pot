@@ -6,7 +6,7 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: Tapfolio 1.2.0\n"
+"Project-Id-Version: Tapfolio 1.2.1\n"
 "Report-Msgid-Bugs-To: https://github.com/mrclksr2409/Tapfolio/issues\n"
 "POT-Creation-Date: 2026-12-21 15:33+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
