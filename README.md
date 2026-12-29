@@ -22,6 +22,7 @@ Contact persons can optionally have their own pages and an overview page. Their 
 - **URL settings** — URL slug (also nested, e.g. `team/contacts`), public pages on/off, overview page on/off (off: no list of all contact persons by URL, feed or site search). Permalinks are rebuilt automatically.
 - **Search engine indexing switch** — `noindex, nofollow` via robots meta tag and `X-Robots-Tag` header, removal from the WordPress, Yoast SEO and Rank Math sitemaps.
 - **vCard download** — a download link for the theme and in the admin list: vCard 3.0 with name, company, department, position, address, phone, mobile, fax, email, website and the portrait as photo. Imports on iPhone, Android, Outlook and macOS. Works even when public pages are off; never indexed.
+- **AI access** — manage contact persons and departments through an MCP plugin (WordPress 6.9+).
 - **Admin list** — portrait, email, phone and a download of the vCard.
 - **Unified admin design** — the settings page uses the bundled WP-Backend UI design system.
 - **Updates from GitHub** — stable (releases of `main`) or beta channel (`beta` branch) via Plugin Update Checker.
@@ -40,6 +41,23 @@ Contact persons can optionally have their own pages and an overview page. Their 
 3. Configure under **Contact Persons → Settings**.
 
 The plugin folder must be named `tapfolio` so updates are detected.
+
+## AI access (MCP)
+
+On WordPress 6.9 and higher, Tapfolio registers its functions with the Abilities API. A plugin that offers abilities as MCP tools, such as [Easy MCP AI](https://docs.easymcpai.com/), makes them available to AI clients. Tapfolio itself opens no additional access to the site.
+
+| Ability | Purpose | Access |
+|---|---|---|
+| `tapfolio/persons-query` | Search, filter and sort contact persons | Read |
+| `tapfolio/person-create` | Create a contact person (draft by default) | Write |
+| `tapfolio/person-update` | Change the submitted fields, departments, portrait or status | Write |
+| `tapfolio/person-delete` | Move a contact person to the trash | Destructive |
+| `tapfolio/departments-query` | List departments | Read |
+| `tapfolio/department-create` | Create a department | Write |
+| `tapfolio/department-update` | Change name or email of a department | Write |
+| `tapfolio/department-delete` | Delete a department permanently, its contact persons are kept | Destructive |
+
+The abilities check the same capabilities as the admin: by default editors and administrators can use them. The read abilities return all contact details, including those of drafts. In Easy MCP AI you switch them on and off under **Easy MCP AI → Tools**; with its default settings, the two read abilities are switched on automatically and the others stay off until you enable them.
 
 ## Hooks & Filters
 
@@ -75,6 +93,10 @@ git push origin v1.0.0
 The workflow `.github/workflows/release.yml` builds `tapfolio.zip` and attaches it to the release. The beta channel follows the `beta` branch; raise the version there to offer a beta update.
 
 ## Changelog
+
+### 2.1.0 — 2026-12-29
+
+- New: AI access. Contact persons and departments can be read and managed through the WordPress Abilities API (WordPress 6.9+), e.g. with an MCP plugin.
 
 ### 2.0.0 — 2026-12-25
 

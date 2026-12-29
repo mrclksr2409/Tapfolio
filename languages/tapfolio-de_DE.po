@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Tapfolio 2.0.0\n"
+"Project-Id-Version: Tapfolio 2.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/mrclksr2409/Tapfolio/issues\n"
 "POT-Creation-Date: 2026-12-25 02:52+0000\n"
 "PO-Revision-Date: 2026-12-21 00:00+0000\n"
@@ -534,3 +534,72 @@ msgstr "Navigation der Abteilungsliste"
 #: includes/class-tapfolio-post-type.php:122
 msgid "&larr; Go to Departments"
 msgstr "&larr; Zu den Abteilungen"
+
+#: includes/class-tapfolio-abilities.php:66
+msgid "Manage contact persons and departments."
+msgstr "Ansprechpartner und Abteilungen verwalten."
+
+#: includes/class-tapfolio-abilities.php:100
+msgid "Find contact persons"
+msgstr "Ansprechpartner suchen"
+
+#: includes/class-tapfolio-abilities.php:151
+msgid "Create a contact person"
+msgstr "Ansprechpartner anlegen"
+
+#: includes/class-tapfolio-abilities.php:161
+msgid "Change a contact person"
+msgstr "Ansprechpartner ändern"
+
+#: includes/class-tapfolio-abilities.php:171
+msgid "Move a contact person to the trash"
+msgstr "Ansprechpartner in den Papierkorb verschieben"
+
+#: includes/class-tapfolio-abilities.php:181
+msgid "List departments"
+msgstr "Abteilungen auflisten"
+
+#: includes/class-tapfolio-abilities.php:196
+msgid "Create a department"
+msgstr "Abteilung anlegen"
+
+#: includes/class-tapfolio-abilities.php:207
+msgid "Change a department"
+msgstr "Abteilung ändern"
+
+#: includes/class-tapfolio-abilities.php:218
+msgid "Delete a department"
+msgstr "Abteilung löschen"
+
+#: includes/class-tapfolio-abilities.php:385
+msgid "The trash is switched off on this website. Please delete the contact person in the WordPress admin."
+msgstr "Der Papierkorb ist auf dieser Website abgeschaltet. Bitte den Ansprechpartner im WordPress-Backend löschen."
+
+#: includes/class-tapfolio-abilities.php:388
+msgid "The contact person could not be moved to the trash."
+msgstr "Der Ansprechpartner konnte nicht in den Papierkorb verschoben werden."
+
+#: includes/class-tapfolio-abilities.php:504
+msgid "This contact person does not exist or is in the trash."
+msgstr "Dieser Ansprechpartner existiert nicht oder liegt im Papierkorb."
+
+#. translators: %d: department ID.
+#: includes/class-tapfolio-abilities.php:521
+#, php-format
+msgid "There is no department with the ID %d."
+msgstr "Es gibt keine Abteilung mit der ID %d."
+
+#: includes/class-tapfolio-abilities.php:546
+msgid "The portrait must be the ID of an image in the media library."
+msgstr "Das Portrait muss die ID eines Bildes aus der Mediathek sein."
+
+#. translators: %s: field label.
+#: includes/class-tapfolio-abilities.php:615
+#: includes/class-tapfolio-abilities.php:647
+#, php-format
+msgid "The value for \"%s\" is not valid."
+msgstr "Der Wert für „%s“ ist ungültig."
+
+#: includes/class-tapfolio-abilities.php:674
+msgid "You are not allowed to do this with this contact person."
+msgstr "Für diesen Ansprechpartner fehlt die nötige Berechtigung."

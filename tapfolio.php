@@ -3,7 +3,7 @@
  * Plugin Name:       Tapfolio
  * Plugin URI:        https://github.com/mrclksr2409/Tapfolio
  * Description:       Contact persons (Ansprechpartner) with departments, their own pages and a vCard download. Configurable URL and search engine indexing.
- * Version:           2.0.0
+ * Version:           2.1.0
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Marcel Kaiser
@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'TAPFOLIO_VERSION', '2.0.0' );
+define( 'TAPFOLIO_VERSION', '2.1.0' );
 define( 'TAPFOLIO_DB_VERSION', '1' );
 define( 'TAPFOLIO_FILE', __FILE__ );
 define( 'TAPFOLIO_DIR', plugin_dir_path( __FILE__ ) );
@@ -38,6 +38,7 @@ require_once TAPFOLIO_DIR . 'includes/class-tapfolio-fields.php';
 require_once TAPFOLIO_DIR . 'includes/class-tapfolio-departments.php';
 require_once TAPFOLIO_DIR . 'includes/class-tapfolio-seo.php';
 require_once TAPFOLIO_DIR . 'includes/class-tapfolio-vcard.php';
+require_once TAPFOLIO_DIR . 'includes/class-tapfolio-abilities.php';
 require_once TAPFOLIO_DIR . 'includes/class-tapfolio-installer.php';
 require_once TAPFOLIO_DIR . 'includes/admin/class-tapfolio-admin.php';
 require_once TAPFOLIO_DIR . 'includes/class-tapfolio.php';

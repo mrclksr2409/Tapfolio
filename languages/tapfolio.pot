@@ -6,7 +6,7 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: Tapfolio 2.0.0\n"
+"Project-Id-Version: Tapfolio 2.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/mrclksr2409/Tapfolio/issues\n"
 "POT-Creation-Date: 2026-12-25 02:52+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
@@ -499,4 +499,73 @@ msgstr ""
 
 #: includes/class-tapfolio-post-type.php:122
 msgid "&larr; Go to Departments"
+msgstr ""
+
+#: includes/class-tapfolio-abilities.php:66
+msgid "Manage contact persons and departments."
+msgstr ""
+
+#: includes/class-tapfolio-abilities.php:100
+msgid "Find contact persons"
+msgstr ""
+
+#: includes/class-tapfolio-abilities.php:151
+msgid "Create a contact person"
+msgstr ""
+
+#: includes/class-tapfolio-abilities.php:161
+msgid "Change a contact person"
+msgstr ""
+
+#: includes/class-tapfolio-abilities.php:171
+msgid "Move a contact person to the trash"
+msgstr ""
+
+#: includes/class-tapfolio-abilities.php:181
+msgid "List departments"
+msgstr ""
+
+#: includes/class-tapfolio-abilities.php:196
+msgid "Create a department"
+msgstr ""
+
+#: includes/class-tapfolio-abilities.php:207
+msgid "Change a department"
+msgstr ""
+
+#: includes/class-tapfolio-abilities.php:218
+msgid "Delete a department"
+msgstr ""
+
+#: includes/class-tapfolio-abilities.php:385
+msgid "The trash is switched off on this website. Please delete the contact person in the WordPress admin."
+msgstr ""
+
+#: includes/class-tapfolio-abilities.php:388
+msgid "The contact person could not be moved to the trash."
+msgstr ""
+
+#: includes/class-tapfolio-abilities.php:504
+msgid "This contact person does not exist or is in the trash."
+msgstr ""
+
+#. translators: %d: department ID.
+#: includes/class-tapfolio-abilities.php:521
+#, php-format
+msgid "There is no department with the ID %d."
+msgstr ""
+
+#: includes/class-tapfolio-abilities.php:546
+msgid "The portrait must be the ID of an image in the media library."
+msgstr ""
+
+#. translators: %s: field label.
+#: includes/class-tapfolio-abilities.php:615
+#: includes/class-tapfolio-abilities.php:647
+#, php-format
+msgid "The value for \"%s\" is not valid."
+msgstr ""
+
+#: includes/class-tapfolio-abilities.php:674
+msgid "You are not allowed to do this with this contact person."
 msgstr ""

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.1.0 – 29.12.2026
+
+- Neu: [KI-Zugriff](KI-Zugriff). Ansprechpartner und Abteilungen lassen sich über die WordPress Abilities API (ab WordPress 6.9) lesen und pflegen, z. B. mit einem MCP-Plugin.
+
 ## 2.0.0 – 25.12.2026
 
 - Entfernt: Shortcode `[tapfolio]`, WPBakery-Element, Kartenvorlage, Einstellungs-Tab *Shortcode* und die Shortcode-Spalten.
